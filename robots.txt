@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.baskentevdesaglik.com.tr/sitemap.xml
