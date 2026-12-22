@@ -1,6 +1,6 @@
 {
   // Numara gelince buraya yazılacak, örn. "905321234567"
-  const PHONE = "";
+  const PHONE = "905318981891";
 
   const svcs = [
     ['serum','serum.jpg','Serum Takılması','Doktorunuzun yazdığı serum tedavisi evinizde takılır ve bitene kadar takip edilir.','center 30%'],
@@ -17,7 +17,7 @@
   document.querySelectorAll('.js-aside').forEach(a => {
     const cur = document.body.dataset.page;
     a.innerHTML = `<div class="box"><h3>Hizmetlerimiz</h3><ul>${svcs.map(s => `<li><a href="${s[0]}.html"${s[0]===cur?' class="on"':''}>${s[2]}</a></li>`).join('')}</ul></div>
-      <div class="box"><h3>Randevu ve bilgi</h3><div class="in"><span class="big tel">0 (5XX) XXX XX XX</span><a class="btn b-red js-call" href="iletisim.html">${callIco}Hemen Arayın</a><a class="btn b-wa js-wa" href="iletisim.html">${waIco}WhatsApp'tan Yazın</a></div></div>`;
+      <div class="box"><h3>Randevu ve bilgi</h3><div class="in"><span class="big tel">0 (531) 898 18 91</span><a class="btn b-red js-call" href="iletisim.html">${callIco}Hemen Arayın</a><a class="btn b-wa js-wa" href="iletisim.html">${waIco}WhatsApp'tan Yazın</a></div></div>`;
   });
 
   const mnav = document.getElementById('mnav'), burger = document.getElementById('burger');
