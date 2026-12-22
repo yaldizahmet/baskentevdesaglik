@@ -48,6 +48,7 @@ nav.main .sub a{font-weight:600;font-size:14.5px}
 @media(min-width:960px){nav.main{display:block}.hcall{display:inline-flex}.burger{display:none}}
 .burger{width:46px;height:46px;border:1px solid var(--line);background:#fff;border-radius:4px;display:grid;place-items:center;cursor:pointer}
 .burger svg{width:22px;height:22px}
+@media(min-width:960px){.burger{display:none}}
 .mnav{display:none;border-top:1px solid var(--line);background:#fff}
 .mnav.open{display:block}
 .mnav a{display:block;padding:13px max(16px,4vw);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font:600 15px Montserrat,Arial,sans-serif}
